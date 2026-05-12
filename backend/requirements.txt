@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+supabase
+python-dotenv
+pillow
+requests
+tensorflow
+numpy
+flask
+ultralytics

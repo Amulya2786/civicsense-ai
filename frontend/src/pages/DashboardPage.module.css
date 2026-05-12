@@ -1,0 +1,215 @@
+.dashboard {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding-bottom: 40px;
+}
+
+.content {
+  margin-left: 80px;
+  padding: 32px;
+}
+
+.greeting {
+  margin-bottom: 32px;
+}
+
+.greeting h2 {
+  font-size: 28px;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+}
+
+.greeting p {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: 14px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.statCard {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.statIcon {
+  font-size: 32px;
+}
+
+.statValue {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--accent-purple);
+}
+
+.statLabel {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.issuesSection {
+  margin-top: 32px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sectionHeader h3 {
+  font-size: 20px;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.viewAllBtn {
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid var(--border-glow);
+  border-radius: 6px;
+  color: var(--accent-cyan);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.viewAllBtn:hover {
+  background: rgba(6, 182, 212, 0.1);
+  border-color: var(--accent-cyan);
+}
+
+.loadingState {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skeleton {
+  height: 120px;
+  background: linear-gradient(90deg, #1A2235 25%, #2A3449 50%, #1A2235 75%);
+  background-size: 200% 100%;
+  border-radius: 12px;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.issuesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.issueCard {
+  padding: 16px;
+  cursor: pointer;
+}
+
+.issueHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.issueBadges {
+  display: flex;
+  gap: 8px;
+}
+
+.issueNumber {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.issueLocation {
+  font-size: 15px;
+  color: var(--text-primary);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.issueTimestamp {
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-bottom: 12px;
+}
+
+.confidenceSection {
+  margin-top: 12px;
+}
+
+.emptyState {
+  padding: 40px;
+  text-align: center;
+}
+
+.emptyState p {
+  color: var(--text-muted);
+  margin: 0 0 16px 0;
+  font-size: 14px;
+}
+
+.createBtn {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #6366F1, #06B6D4);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.createBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 16px rgba(99, 102, 241, 0.3);
+}
+
+@media (max-width: 768px) {
+  .content {
+    margin-left: 0;
+    margin-bottom: 80px;
+    padding: 16px;
+  }
+
+  .greeting h2 {
+    font-size: 20px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .statCard {
+    padding: 16px;
+  }
+
+  .statValue {
+    font-size: 28px;
+  }
+}
